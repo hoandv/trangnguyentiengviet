@@ -1,0 +1,25 @@
+﻿E_OPTIONS=24
+==== [de11] Đề số 11 (30 câu) | Câu 15 [mc] Những con vật nào có trong bức tranh sau?  {ảnh x1} | E. khỉ
+==== [g2-9] Chuyên đề 3 - Mở rộng vốn từ: Mở rộng vốn từ về thiếu nhi  | Câu 6 [mc] Những câu nào dưới đây có từ chỉ tính nết của trẻ em? | E. Bà em có gương mặt rất hiền hậu.
+==== [g2-9] Chuyên đề 3 - Mở rộng vốn từ: Mở rộng vốn từ về thiếu nhi  | Câu 13 [mc] Những từ nào là từ chỉ tính nết của trẻ em? | E. bơi lội
+==== [g2-10] Chuyên đề 3 - Mở rộng vốn từ: Mở rộng vốn từ về gia đình  | Câu 6 [mc] Những việc làm nào dưới đây thể hiện sự quan tâm, chăm sóc của em đối với người | E. Nhặt rau giúp mẹ
+==== [g2-10] Chuyên đề 3 - Mở rộng vốn từ: Mở rộng vốn từ về gia đình  | Câu 13 [mc] Những từ nào dưới đây có thể điền vào chỗ trống trong câu sau? / Em rất […] ôn | E. kính trọng
+==== [g2-10] Chuyên đề 3 - Mở rộng vốn từ: Mở rộng vốn từ về gia đình  | Câu 16 [mc] Những tiếng nào dưới đây có thể ghép với tiếng "yêu" để tạo thành từ chỉ tình  | E. nhường
+==== [g2-18] Chuyên đề 4 - Từ loại: Từ chỉ sự vật (20 câu) | Câu 3 [mc] Những từ ngữ nào dưới đây chỉ đồ vật sử dụng trong giờ Mĩ thuật? | E. tàu hoả
+==== [g2-18] Chuyên đề 4 - Từ loại: Từ chỉ sự vật (20 câu) | Câu 4 [mc] Những từ ngữ nào dưới đây chỉ đồ vật sử dụng trong nhà bếp? | E. bàn là
+==== [g2-18] Chuyên đề 4 - Từ loại: Từ chỉ sự vật (20 câu) | Câu 6 [mc] Những câu nào dưới đây có từ chỉ đồ dùng học tập? | E. Cô lao công giúp chúng em dọn dẹp sân trường.
+==== [g2-18] Chuyên đề 4 - Từ loại: Từ chỉ sự vật (20 câu) | Câu 15 [mc] Những đoạn thơ nào dưới đây chứa từ chỉ cây cối? | E. Tiếng chim nhỏ chíp chiu
+==== [g2-18] Chuyên đề 4 - Từ loại: Từ chỉ sự vật (20 câu) | Câu 17 [mc] Những từ nào trong đoạn thơ dưới đây chỉ người? / "Lặng rồi cả tiếng con ve /  | E. ông
+==== [g2-19] Chuyên đề 4 - Từ loại: Từ chỉ hoạt động (20 câu) | Câu 2 [mc] Những ngữ từ nào dưới đây chỉ hoạt động của hoạ sĩ? | E. đưa thư
+==== [g2-19] Chuyên đề 4 - Từ loại: Từ chỉ hoạt động (20 câu) | Câu 3 [mc] Những từ nào dưới đây là từ chỉ hoạt động của bác nông dân? | E. phẫu thuật
+==== [g2-19] Chuyên đề 4 - Từ loại: Từ chỉ hoạt động (20 câu) | Câu 12 [mc] Những từ nào dưới đây chỉ hoạt động của cầu thủ bóng đá? | E. thủ môn
+==== [g2-19] Chuyên đề 4 - Từ loại: Từ chỉ hoạt động (20 câu) | Câu 15 [mc] Đoạn thơ dưới đây có những từ nào chỉ hoạt động? / "Bàn tay cô giáo / Buộc tóc | E. cô giáo
+==== [g2-19] Chuyên đề 4 - Từ loại: Từ chỉ hoạt động (20 câu) | Câu 17 [mc] Thôn Độc Lập nơi Thu đang sống phát động phong trào Môi trường xanh để người d | E. Sử dụng nhiều giấy
+==== [g2-19] Chuyên đề 4 - Từ loại: Từ chỉ hoạt động (20 câu) | Câu 18 [mc] Hà muốn kể cho Thuỷ nghe về những hoạt động của gia đình Hà vào buổi tối nhưng | E. Bữa tối của cả nhà rất ngon miệng.
+==== [g2-20] Chuyên đề 4 - Từ loại: Từ chỉ đặc điểm (19 câu) | Câu 1 [mc] Những từ nào dưới đây chỉ đặc điểm của đôi mắt? | E. hồng hào
+==== [g2-20] Chuyên đề 4 - Từ loại: Từ chỉ đặc điểm (19 câu) | Câu 3 [mc] Những từ nào dưới đây chỉ đặc điểm của ngọn núi? | E. bé xíu
+==== [g2-20] Chuyên đề 4 - Từ loại: Từ chỉ đặc điểm (19 câu) | Câu 4 [mc] Những câu nào dưới đây có từ chỉ đặc điểm? | E. Nhi tập đánh đàn tranh.
+==== [g2-20] Chuyên đề 4 - Từ loại: Từ chỉ đặc điểm (19 câu) | Câu 6 [mc] Những từ nào dưới đây có thể điền được vào chỗ trống trong câu sau? / […] như c | E. trắng
+==== [g2-20] Chuyên đề 4 - Từ loại: Từ chỉ đặc điểm (19 câu) | Câu 14 [mc] Đoạn thơ dưới đây có những từ nào chỉ đặc điểm? / "Ve sầu thì bận rộn / Viết b | E. dế
+==== [g2-20] Chuyên đề 4 - Từ loại: Từ chỉ đặc điểm (19 câu) | Câu 15 [mc] Tiếng "nhỏ" có thể ghép với những tiếng nào dưới đây để tạo thành các từ? | E. xíu
+==== [g2-20] Chuyên đề 4 - Từ loại: Từ chỉ đặc điểm (19 câu) | Câu 17 [mc] Thảo gọi điện thoại trò chuyện với người bạn ở phương xa là An, / Thảo muốn nó | E. Những hạt cát lấp lánh giống như những viên đá, viên cườm.

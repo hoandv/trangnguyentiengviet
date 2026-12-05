@@ -1,0 +1,18 @@
+﻿build-data.ps1:151: if ($text -eq 'Chọn một đáp án đúng') { $q.type = 'mc'; continue }
+build-data.ps1:153: if ($q.type -eq 'mc' -and $text -cmatch '^[A-D]$') {
+build-data.ps1:161: foreach ($x in $questions) { if ($x.type -eq 'mc' -and $x.options.Count -lt 2) { $x.type = 'input' } }
+build-data.ps1:201: $ms = [regex]::Matches($rest, '(?<![\p{L}\p{N}])([1-9]|[a-e])\s*[\.\)/]\s*')
+build-data.ps1:208: elseif ($v -cmatch '^[a-e]$' -and [int][char]$v -eq $nextChr) { [void]$toks.Add(@{ side = 'R'; m = $m }); $nextChr++ }
+build-data.ps1:240: $R = @($ls | Where-Object { $_ -cmatch '^\s*[a-e]\s*/' })
+build-data.ps1:243: $text = (($ls | Where-Object { $_ -notmatch '^\s*\d+\s*/' -and $_ -cnotmatch '^\s*[a-e]\s*/' -and
+build-data.ps1:244: $_ -notmatch '^\s*Chọn một đáp án' -and $_ -notmatch '^\s*[A-D]\s*\.?\s*\.?\s*\d\s*-\s*[a-e]' }) -join "`n").Trim()
+build-data.ps1:245: $m = New-MatchQuestion $text $q.images @($L | ForEach-Object { Item ($_ -replace '^\s*\d+\s*/', '') $null }) @($R | ForEach-Object { Item ($_ -replace '^\s*[a-e]\s*/', '') $null })
+build-data.ps1:283: $letters = if ($upper) { 'ABCD' } else { 'abcd' }
+build-data.ps1:284: $re = if ($upper) { '(?<![\p{L}\p{N}])([A-D])\s*[\.\)/]' } else { '(?<![\p{L}\p{N}])([a-d])\s*[\.\)/]' }
+build-data.ps1:291: $expect = 0
+build-data.ps1:293: if ($expect -lt 4 -and $m.Groups[1].Value -ceq $letters[$expect].ToString()) { [void]$accepted.Add($m); $expect++ }
+build-data.ps1:330: [void]$q.options.Add([ordered]@{ key = 'ABCD'[$k].ToString(); text = $otext; images = $oimgs })
+build-data.ps1:332: $q.type = 'mc'
+build-data.ps1:342: if ($q.type -eq 'mc' -and ($q.options | Where-Object { -not $_.text -and $_.images.Count -eq 0 })) { return $null }
+build-data.ps1:364: # trong bản đáp án, có câu bị đặt đáp án A-D SAU phần hướng dẫn -> vẫn lấy đáp án
+app.js:334: if (q.type === 'mc') {
